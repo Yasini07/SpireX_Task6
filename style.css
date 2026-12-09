@@ -1,0 +1,139 @@
+/* Basic page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1effa;
+    color: #333;
+    padding: 30px 20px;
+}
+
+/* Heading section */
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #514477;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #77718b;
+    font-size: 15px;
+}
+
+/* Profile card layout */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual cards */
+.profile-card {
+    background-color: white;
+    width: 260px;
+    padding: 25px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(60, 45, 90, 0.10);
+    transition: transform 0.3s ease;
+}
+
+/* Profile images */
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Names */
+.profile-card h2 {
+    color: #514477;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Description */
+.profile-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+/* Skills */
+.skills {
+    margin-bottom: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #eee9fa;
+    color: #514477;
+    padding: 6px 10px;
+    margin: 4px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* Button styling */
+.profile-card button {
+    background-color: #7562a8;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Hover effects */
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-card button:hover {
+    background-color: #514477;
+}
+
+/* Profile message */
+#profile-message {
+    text-align: center;
+    color: #514477;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 25px auto;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    .profile-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}

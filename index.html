@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Profiles</h1>
+        <p>A little introduction about us!</p>
+    </header>
+
+    <section class="profile-container">
+
+        <!-- Yasini -->
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Yasini">
+            <h2>Yasini</h2>
+            <p>CSE student exploring web development and programming.</p>
+
+            <div class="skills">
+                <span>Java</span>
+                <span>Python</span>
+                <span>HTML</span>
+            </div>
+
+            <button onclick="showProfile('Yasini')">
+                View Profile
+            </button>
+        </div>
+
+        <!-- Vaishu -->
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Vaishu">
+            <h2>Vaishu</h2>
+            <p>Interested in creative web design and user-friendly websites.</p>
+
+            <div class="skills">
+                <span>C++</span>
+                <span>Java</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button onclick="showProfile('Vaishu')">
+                View Profile
+            </button>
+        </div>
+
+        <!-- Varun -->
+        <div class="profile-card">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Varun">
+            <h2>Varun</h2>
+            <p>Interested in programming and developing practical applications.</p>
+
+            <div class="skills">
+                <span>Java</span>
+                <span>C++</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button onclick="showProfile('Varun')">
+                View Profile
+            </button>
+        </div>
+
+    </section>
+
+    <div id="profile-message"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
